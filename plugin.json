@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "simple-memory",
+	"version": "0.1.0",
+	"title": "Simple Memory",
+	"description": "A short memory for the agents: one for everything and one per project, kept by the agents and editable in Settings.",
+	"requires": ["pi.coding", "pi.harness"]
+}
